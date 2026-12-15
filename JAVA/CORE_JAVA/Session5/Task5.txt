@@ -1,0 +1,6 @@
+5.
+Explain in 4-5 lines how a 2D array in Java can be used to model a database table, 
+such as a Spotify playlist table with columns for song name, artist, and duration.
+
+
+A 2D array in Java can be used to represent a database table in rows and columns. Each row represents a song, and each column stores information about that song. For example, the columns can store song name, artist, and duration. We can access a particular value using row and column indexes. Nested loops can be used to display all playlist records.
